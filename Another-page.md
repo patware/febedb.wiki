@@ -1,3 +1,7 @@
-# Another page
+# header 1
 
-inline or sub folder?
+bla bla
+
+## header 2
+
+lorem ipsum
