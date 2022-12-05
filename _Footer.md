@@ -1,0 +1,1 @@
+This is a custom footer, does it apply to every page ?
